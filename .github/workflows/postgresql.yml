@@ -35,7 +35,7 @@ jobs:
         working-directory: packages/hermes-api
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: astral-sh/setup-uv@v10.3.3
+      - uses: astral-sh/setup-uv@v10.4.2
       - uses: actions/setup-python@v7.1.0
         with:
           python-version: '3.15'
