@@ -66,7 +66,7 @@ jobs:
     if: needs.detect-changes.outputs.dependency-config == 'true'
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/renovatebot/renovate:44.257.0@sha256:a8a60308419c2ed2b88c68ba4cc22fc22b06f89e4c0a62b664d9514509fa0462
+      image: ghcr.io/renovatebot/renovate:44.264.1@sha256:35777dd4aa87beee05ba64c7728a2c5e3c70687fdb654909710bac93c697efd1
       # Checkout must write to GitHub's runner-owned state and workspace mounts.
       options: --user 0:0
     steps:
