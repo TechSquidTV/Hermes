@@ -1,5 +1,5 @@
 # Hermes App Dockerfile - Static Build Only
-FROM node:26-alpine@sha256:6bd9ab43c0ec0190ca7b2d193906cb8b7edf6e7f4afa43ddeccd6452710bffb5 AS base
+FROM node:26-alpine@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e AS base
 
 # Corepack selects the package manager pinned in the root manifest.
 ENV PNPM_HOME="/pnpm"
@@ -24,7 +24,7 @@ COPY packages/hermes-app/ ./packages/hermes-app/
 RUN pnpm --filter hermes-app build
 
 # Production image - nginx serving static files with runtime config
-FROM nginx:1.31-alpine@sha256:fb4658584bd9a916ffb6f6e365f97c25cfdb2923801f551ea08356e695f14ff7 AS runner
+FROM nginx:1.31-alpine@sha256:15306c4d74667b1bc983f3683fd35331b2eceb1325c860df6905b568b3a0ebbb AS runner
 
 # Serialize deployer-provided runtime values as JSON, including quotes/newlines.
 RUN apk add --no-cache jq
