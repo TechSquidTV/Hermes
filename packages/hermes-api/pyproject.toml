@@ -4,7 +4,7 @@ version = "1.0.2"
 description = "Hermes API server for video downloading"
 requires-python = ">=3.15.3"
 dependencies = [
-    "fastapi>=0.168.1",
+    "fastapi>=0.170.4",
     "uvicorn[standard]>=0.58.0",
     "sqlalchemy[asyncio]>=2.1.10",
     "aiosqlite>=0.22.1",
@@ -12,8 +12,8 @@ dependencies = [
     "celery[redis]>=5.7.0",
     "redis>=8.2.1",
     "yt-dlp[default]>=2026.12.12",
-    "pydantic[email]>=2.14.3",
-    "python-multipart>=0.0.36",
+    "pydantic[email]>=2.14.4",
+    "python-multipart>=0.0.37",
     "PyJWT[crypto]>=2.15.1",
     "bcrypt>=5.1.0",
     "pydantic-settings>=2.16.4",
@@ -30,8 +30,8 @@ dev = [
     "pytest-mock>=3.17.0",
     "black>=26.12.0",
     "isort>=9.0.2",
-    "ruff>=0.17.7",
-    "mypy>=2.4.1",
+    "ruff>=0.17.8",
+    "mypy>=2.5.0",
     "pytest-cov>=7.1.0",
 ]
 
